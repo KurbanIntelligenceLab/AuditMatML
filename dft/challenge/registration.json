@@ -1,0 +1,274 @@
+{
+  "protocol_id": "AuditMatML-Prospective-QE-Challenge-v1",
+  "parent_code_revision_at_setup": "5ff7f933aa5fcccd9cb8fef5cc3ca2fe1f0bd171",
+  "registered_seed": 20261118,
+  "q": 0.1,
+  "budget_per_arm": 50,
+  "pool_size_N": 484,
+  "private_competitors_count": 204,
+  "total_private_hull_structures": 688,
+  "frozen_public_mp_phases_count": 4606,
+  "arms": [
+    {
+      "arm": "auditmatml",
+      "callable": "audit_cs.harness:method_auditmatml",
+      "role": "proposed"
+    },
+    {
+      "arm": "audit_transfer",
+      "callable": "audit_cs.harness:method_audit_transfer",
+      "role": "primary_baseline"
+    },
+    {
+      "arm": "unscreened_conformal",
+      "callable": "audit_cs.harness:method_unscreened_conformal",
+      "role": "secondary_baseline"
+    },
+    {
+      "arm": "fixed_top_k_conformal",
+      "callable": "audit_cs.harness:method_fixed_top_k_conformal",
+      "role": "secondary_baseline"
+    }
+  ],
+  "score_definition": {
+    "initial_shared_ranking": "s_lcb = mean([-e_hull_orb_v3_mpa, -e_hull_mattersim_5m]) - 1.0 * std([-e_hull_orb_v3_mpa, -e_hull_mattersim_5m]) + 1e-9 * Uniform(0,1)[seed=4]",
+    "individual_models_supplied_to_auditmatml": [
+      "orb_v3_mpa",
+      "mattersim_5m"
+    ],
+    "training_prior_for_audit_transfer": {
+      "file": "dft/challenge/train_prior_lcb.csv.gz",
+      "sha256": "5a20c27f31a25aff76843bbb83071a7408c7aa34d24df487f484bf384c61c403",
+      "verification": {
+        "n_source": 3925,
+        "source_pos_rate": 0.05834394904458599,
+        "source_score_min": -1.292783720570664,
+        "source_score_max": 0.2501046294333322,
+        "target_score_min": -0.3215241599094724,
+        "target_score_max": 0.2727672390961257,
+        "prior_prob_top": 0.9995802416953106,
+        "prior_prob_bottom": 0.0003584905405840085,
+        "prior_logit_span": 15.708661360484346,
+        "batch_sizes_with_prior": [
+          9,
+          41
+        ],
+        "batch_sizes_without_prior": [
+          1,
+          1,
+          1,
+          47
+        ],
+        "uses_prior_branch": true,
+        "pilot_queries_differ_from_noprior": true
+      }
+    }
+  },
+  "physical_endpoint": {
+    "code": "Quantum ESPRESSO PWSCF v7.5 (vc-relax)",
+    "pseudopotentials": "GBRV v1.5 PBE ultrasoft",
+    "ecutwfc_ry": 40,
+    "ecutrho_ry": 200,
+    "smearing": "Marzari-Vanderbilt (degauss = 0.01 Ry)",
+    "kpoint_spacing_inv_angstrom": 0.3,
+    "energy_bridge": "MaterialsProject2020Compatibility + dft/footing_offset_v2.json (420-phase per-element offset) + dft/state.json el_* references",
+    "hull_definition": "Subsystem-complete convex hull over all frozen Materials Project GGA/GGA+U phases (all unit-cell sizes) + all <=12-site GNoME private structures in subsystem closure S(k) <= S(i)",
+    "stability_threshold_ev_per_atom": 1e-06
+  },
+  "retry_rules": {
+    "attempt_1": "mixing_beta=0.4, electron_maxstep=200, nstep=60 (80 for tight), etot_conv_thr=1e-3, forc_conv_thr=5e-3, press_conv_thr=1.0",
+    "attempt_2_on_scf_or_bfgs_nonconvergence": "mixing_beta=0.2, mixing_mode='local-TF', electron_maxstep=300, nstep=100 (120 for tight) from intermediate relaxed structure if >=1 ionic step converged, preserving identical Hamiltonian/cutoffs/k-grid",
+    "launcher_fault_guard": "Up to 3 immediate retries if MPI/launcher exits before printing 'Program PWSCF'; never counted as physical non-convergence",
+    "unresolved_failure_handling": "Logged explicitly in unresolved_failures; conservative y=0 point assignment with exact [y=0, y=1] worst-case interval bounds reported for shortlist FDP and primary paired difference"
+  },
+  "verification_design": {
+    "mode_rule": "Exhaustive verification of the union of newly shortlisted candidates across all 4 arms if uncached closure structures <= 700; otherwise stratified SRSWOR prioritizing Stratum 1 = newly_shortlisted(auditmatml) ^ newly_shortlisted(audit_transfer) followed by Stratum 2 = remaining union, with finite-population Horvitz-Thompson 95% CIs",
+    "max_verify_structures": 700,
+    "near_hull_tight_recheck": {
+      "cache_key_prefix": "tight_cand_",
+      "window_abs_e_hull_ev_atom": 0.015,
+      "max_targets": 16,
+      "settings": "tight=True: k-spacing 0.2 A^-1, conv_thr=1e-8, etot_conv_thr=1e-4, forc_conv_thr=1e-3, press_conv_thr=0.5, nstep=80"
+    }
+  },
+  "primary_metric": {
+    "definition": "Paired difference (AuditMatML minus audit_transfer) in newly shortlisted candidates (excluding labels already known at lock from that arm's own authorized target/competitor relaxations) independently confirmed stable by QE (e_hull_signed <= 1e-6 eV/atom)",
+    "cohort_decision_rule": "+1 or more extra fully verified newly shortlisted hit counts as an observed win on this cohort; 0 is a tie; -1 or fewer is an observed loss; ties and losses published under the identical rule"
+  },
+  "file_sha256s": {
+    "gnome_stable_materials_summary_csv": "c37bffb9dd6c51d38d259a2d340ecf796194729f656d474828512390db1ff0c9",
+    "gnome_by_id_zip": "2020b4a5012c526184be1e3771b69a658d9ab8359fb721fdfbcbc722cbaba397",
+    "gbrv_all_pbe_upf_v1_5_tar_gz": "4ebfeaa4c9d916c1ac2da6e89ec888fdffce096714f1956db01fea5ec9c9e4f0",
+    "historical_pool4_json": "141b2e7c1d403f34d37300dc3e433f57bf7727512e5d645814b92dbffefda2f9",
+    "historical_round4_exposure_zip": "8398827c90c347123449c704ce6e1bdb0dab5b503d77bb6da526a429d9a87165",
+    "footing_offset_v2_json": "0adf30a01e940f06944c201afe9ffb96780f5bd21c4649d5bde0f70ec70b79fd",
+    "historical_state_json": "1fc6127c241a670c6fc367aa7b53a487904689b4a113efd4d80ad9721c254855",
+    "mp_energies_csv_gz": "f1d083a56cacb02cdcb556830f58216890f84503c6a19e1c53bf92939aaedb8e",
+    "census_counts_json": "46331209fd66520a97c1e144a5accb6abd879d74d3b1cdfbbb4ae116c185ea68",
+    "selectable_targets_json": "69620ce58e401ea924f385e31fe96f21f279c5375c9e8c526e2e123c725e21c3",
+    "selectable_targets_meta_csv": "e4ef7ed32143e834b4aa9834f76099d008ffe554ee28ba8e5a01a96288891807",
+    "private_competitors_json": "43a6f2f859d87ecfc8629a55979b383c9e13a4461d828ea298628625d65635a9",
+    "frozen_public_reference_csv_gz": "02c51b372c9a4dc33ba3338314e2f5b5ca16314fa09bed6652dd7d287e748961",
+    "challenge_scores_csv": "d284929b254c0310f6ea644b9f03e7af80b22a6d2fda0296ef3c5f60d18005d2",
+    "train_prior_lcb_csv_gz": "5a20c27f31a25aff76843bbb83071a7408c7aa34d24df487f484bf384c61c403",
+    "preregistration_forecast_json": "88d8f750c4ef8557cb66ba5e59fce912056b59500f6e9ffde5eb1f024bc81f6f"
+  },
+  "pseudopotential_sha256s": {
+    "Ag": {
+      "file": "ag_pbe_v1.4.uspp.F.UPF",
+      "sha256": "cfb16e120775920fbb126a40ea1837800c470f73383350886baea2bc3497a439"
+    },
+    "Al": {
+      "file": "al_pbe_v1.uspp.F.UPF",
+      "sha256": "0fdd0d7cf85ffb2b872041de4a9626c1f70646c4b81181b7dba92beb61f5811d"
+    },
+    "As": {
+      "file": "as_pbe_v1.uspp.F.UPF",
+      "sha256": "4efb445678da201315046920a88080635a23bb15886a6c3bdf698fbd409f5a4a"
+    },
+    "Au": {
+      "file": "au_pbe_v1.uspp.F.UPF",
+      "sha256": "9c6a15bb8b6555cb83108228ace633e31aee2f5ff39145262bdd3f3cec53e687"
+    },
+    "B": {
+      "file": "b_pbe_v1.4.uspp.F.UPF",
+      "sha256": "01a3696c14b1b245b9741165ffea38120b879286cddbeb956142f8fa922941ee"
+    },
+    "Br": {
+      "file": "br_pbe_v1.4.uspp.F.UPF",
+      "sha256": "611dc0ac2804aed2e5b8a3c138f272b2a4e131009aad5279454170f948176951"
+    },
+    "Cd": {
+      "file": "cd_pbe_v1.uspp.F.UPF",
+      "sha256": "ee49e094ab5a838423d284bf19d1e47e7b15993a78721aac93e8a91179d5065a"
+    },
+    "Cl": {
+      "file": "cl_pbe_v1.4.uspp.F.UPF",
+      "sha256": "5b1ebdea1e5ba743fba0100806206287e1f7f00460c7e6f19791446beaee0655"
+    },
+    "Cu": {
+      "file": "cu_pbe_v1.2.uspp.F.UPF",
+      "sha256": "9dede247b34c656925badd5241675d0ad77e199249917cd4a927bf0a2e2ab004"
+    },
+    "F": {
+      "file": "f_pbe_v1.4.uspp.F.UPF",
+      "sha256": "9802dd8e5c30fe92ff0a8dc0865f4fb9023d6a3a42caccdd33c0de6de83d0883"
+    },
+    "Ga": {
+      "file": "ga_pbe_v1.4.uspp.F.UPF",
+      "sha256": "fad177bcfecf1afc8eed2c76d4b865882da32e895874cf2156aea4ce100d33d1"
+    },
+    "Hf": {
+      "file": "hf_pbe_v1.uspp.F.UPF",
+      "sha256": "c448eb140dac71cfdb4debc9f884ad6dacc92b2d099cff1fe4d0556223a6342e"
+    },
+    "I": {
+      "file": "i_pbe_v1.uspp.F.UPF",
+      "sha256": "2da54272dafa372c274f092c26d6649f4d7a1ffe3a888ff240e7ad9b85958bb5"
+    },
+    "In": {
+      "file": "in_pbe_v1.4.uspp.F.UPF",
+      "sha256": "1d4189c96b7cdd5fc832f6d95ddd4ed8e6b3d54cd525185e18884d52a1bd391e"
+    },
+    "Ir": {
+      "file": "ir_pbe_v1.2.uspp.F.UPF",
+      "sha256": "7fb680571391e90cc59b343841d65f69fbf47382191c6fc511717f0e0b689e03"
+    },
+    "La": {
+      "file": "la_pbe_v1.uspp.F.UPF",
+      "sha256": "9b616892b1e73cb3a8611ee076157655fc12e4bca3c88eddef0e3fba2f97d604"
+    },
+    "Mg": {
+      "file": "mg_pbe_v1.4.uspp.F.UPF",
+      "sha256": "84a2ce998da82ed0d4e82253bbad1ee281cae4c3001fceba688e54f450c096bf"
+    },
+    "Mo": {
+      "file": "mo_pbe_v1.uspp.F.UPF",
+      "sha256": "a9655d29e33509aa90c2f7c46707ffa5ecf91ab5f040393033702a7da7d72782"
+    },
+    "Nb": {
+      "file": "nb_pbe_v1.uspp.F.UPF",
+      "sha256": "ca4fa06155a6ddb38faccd98b82990d0aad5053765b5361b42520073d014173f"
+    },
+    "Os": {
+      "file": "os_pbe_v1.2.uspp.F.UPF",
+      "sha256": "fb26113f4c4f67a8e0f996bff2a6411a1abdbd12c0d023912361536fdfde4d28"
+    },
+    "P": {
+      "file": "p_pbe_v1.5.uspp.F.UPF",
+      "sha256": "444c5da581b9e7dcb6a4b0aebdc19d4931579ebc5a87c534610f27b1d9f1b662"
+    },
+    "Pb": {
+      "file": "pb_pbe_v1.uspp.F.UPF",
+      "sha256": "4b8527e7e8c6da86173825f1c5ab9cfeeb04525e46e5a5c5d0d13bf3059ceeeb"
+    },
+    "Pd": {
+      "file": "pd_pbe_v1.4.uspp.F.UPF",
+      "sha256": "dc50a693de563f6dca6ab6c906915548e2b578f5cb0d1fe6a87bbbfabfec3c37"
+    },
+    "Pt": {
+      "file": "pt_pbe_v1.4.uspp.F.UPF",
+      "sha256": "69f60fd2451b1845888681f987a801a2c45a8df104d0fe0b43ad4cd1c6e3ad81"
+    },
+    "Re": {
+      "file": "re_pbe_v1.2.uspp.F.UPF",
+      "sha256": "61146e72676c25b08fce566316216ce8c1e4ec1317f418513daf36e6e52a65eb"
+    },
+    "Rh": {
+      "file": "rh_pbe_v1.4.uspp.F.UPF",
+      "sha256": "6613907691646edb1468ebae3f64ea9732fdb4ed4d57dc06b6ce43dcd83458eb"
+    },
+    "Ru": {
+      "file": "ru_pbe_v1.2.uspp.F.UPF",
+      "sha256": "8ad60085461e72b96209418a3d0dfa54d0430b90859a251892a6a92caaf68c61"
+    },
+    "S": {
+      "file": "s_pbe_v1.4.uspp.F.UPF",
+      "sha256": "84ad731864187f416f714e961c3ad2f04dcbf811618e724d277885c18cb470df"
+    },
+    "Sc": {
+      "file": "sc_pbe_v1.uspp.F.UPF",
+      "sha256": "72f5cdb6ac81600152478326b3b9a6516b96bee23e9062f4af937128253da4f0"
+    },
+    "Se": {
+      "file": "se_pbe_v1.uspp.F.UPF",
+      "sha256": "fcb1fe6e9c54d43fd3537f1103b9003ba92975e80c0a0214b21d1bf4abb494c8"
+    },
+    "Sn": {
+      "file": "sn_pbe_v1.4.uspp.F.UPF",
+      "sha256": "3f2a3865d4365dbdd3cf5229a6171dcf2c5dad3b8c1df4ac870c99efae9c1dba"
+    },
+    "Ta": {
+      "file": "ta_pbe_v1.uspp.F.UPF",
+      "sha256": "e0850b94d7007d47691d131db1fa5ffdaaa6f6a573c1ebf1fb425e46ed891ee1"
+    },
+    "Te": {
+      "file": "te_pbe_v1.uspp.F.UPF",
+      "sha256": "5f18f14282ab78c660a46a08ed8787a1247036c7509b7c0436d8441faf497e36"
+    },
+    "Ti": {
+      "file": "ti_pbe_v1.4.uspp.F.UPF",
+      "sha256": "747afa52fa17dc061e9eff72bcea534e81ffa5a4a5d33af3eb8fc9f1b3aee580"
+    },
+    "Tl": {
+      "file": "tl_pbe_v1.2.uspp.F.UPF",
+      "sha256": "018619075345aa953f960db6fbb6d7bba035adf76a8b210d57179489d14b1be2"
+    },
+    "W": {
+      "file": "w_pbe_v1.2.uspp.F.UPF",
+      "sha256": "3cb024d05ba2413340c9e993bc149bf94d44fb23e609642466d87ca30c88c569"
+    },
+    "Y": {
+      "file": "y_pbe_v1.4.uspp.F.UPF",
+      "sha256": "b762ae484e6d84e502a025453005181d6a4512982b0f65b8ec34aa9512b9eef1"
+    },
+    "Zn": {
+      "file": "zn_pbe_v1.uspp.F.UPF",
+      "sha256": "7710c776159022cdfa14188f04942712811d9a24ad0e74db5ce7c3bdfb95dbbf"
+    },
+    "Zr": {
+      "file": "zr_pbe_v1.uspp.F.UPF",
+      "sha256": "d56e2997788a4b3d90bb829416161ff9eb6ccdfe377cb52acfbdd2175f4b4acf"
+    }
+  }
+}

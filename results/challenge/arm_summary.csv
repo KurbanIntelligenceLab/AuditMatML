@@ -1,0 +1,5 @@
+arm,role,queries,audited_hits,locked_shortlist_size,known_at_lock_size,known_at_lock_confirmed_hits,previously_unmeasured_shortlist_size,newly_shortlisted_confirmed_hits,newly_shortlisted_ci95_lo,newly_shortlisted_ci95_hi,newly_shortlisted_bound_lo,newly_shortlisted_bound_hi,total_locked_confirmed_hits,realized_fdp_locked,realized_fdp_bound_lo,realized_fdp_bound_hi,realized_fdp_newly_shortlisted,unresolved_failures,audit_only_structures,audit_only_core_hours,audit_plus_verify_structures,audit_plus_verify_core_hours
+auditmatml,proposed,50,48,434,35,31,399,335.0,335.0,335.0,335,358,366.0,0.156682,0.103687,0.156682,0.160401,23,147,79.6459,688,458.2564
+audit_transfer,primary_baseline,50,48,31,10,9,21,21.0,21.0,21.0,21,21,30.0,0.032258,0.032258,0.032258,0.0,0,119,73.564,154,92.4817
+unscreened_conformal,secondary_baseline,50,48,434,34,30,400,336.0,336.0,336.0,336,359,366.0,0.156682,0.103687,0.156682,0.16,23,146,79.9607,688,458.2564
+fixed_top_k_conformal,secondary_baseline,50,49,200,24,21,176,156.0,156.0,156.0,156,170,177.0,0.115,0.045,0.115,0.113636,14,136,66.6209,424,272.3212

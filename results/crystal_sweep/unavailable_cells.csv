@@ -1,0 +1,4 @@
+pool_id,tier,requested_N,available_N,reason
+alexandria_val_ood,Val-OOD,5000,2408,full_eligible_pool_smaller_than_requested_N
+oqmd_test_ood,Test-OOD,5000,2967,full_eligible_pool_smaller_than_requested_N
+gnome_heldout_test_ood,Test-OOD,5000,3268,full_eligible_pool_smaller_than_requested_N

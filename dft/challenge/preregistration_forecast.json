@@ -1,0 +1,51 @@
+{
+  "benchmark_12site_dev_core_hours_per_relaxation": 0.185,
+  "affordable_allocation_core_hours": 150.0,
+  "max_verify_structures_cap": 700,
+  "scenarios": {
+    "moderate_base_rate_30pct": {
+      "empirical_base_rate": 0.3416,
+      "expected_certified_by_arm": {
+        "auditmatml": 91.14,
+        "audit_transfer": 39.3,
+        "unscreened_conformal": 82.08,
+        "fixed_top_k_conformal": 101.59
+      },
+      "expected_confirmed_hits_by_arm": {
+        "auditmatml": 80.49,
+        "audit_transfer": 37.65,
+        "unscreened_conformal": 72.15,
+        "fixed_top_k_conformal": 90.25
+      },
+      "expected_paired_diff_hits": 42.84,
+      "single_cohort_win_prob": 0.762,
+      "expected_deduplicated_audit_targets": 106.3,
+      "expected_unqueried_union_shortlist": 87.2,
+      "expected_primary_symmetric_diff": 68.4,
+      "expected_total_unique_qe_structures": 280.6,
+      "expected_deduplicated_core_hours": 51.9
+    },
+    "high_base_rate_74pct": {
+      "empirical_base_rate": 0.7574,
+      "expected_certified_by_arm": {
+        "auditmatml": 266.86,
+        "audit_transfer": 39.46,
+        "unscreened_conformal": 260.86,
+        "fixed_top_k_conformal": 196.28
+      },
+      "expected_confirmed_hits_by_arm": {
+        "auditmatml": 238.05,
+        "audit_transfer": 38.02,
+        "unscreened_conformal": 233.19,
+        "fixed_top_k_conformal": 188.44
+      },
+      "expected_paired_diff_hits": 200.03,
+      "single_cohort_win_prob": 0.925,
+      "expected_deduplicated_audit_targets": 106.8,
+      "expected_unqueried_union_shortlist": 232.3,
+      "expected_primary_symmetric_diff": 232.6,
+      "expected_total_unique_qe_structures": 491.7,
+      "expected_deduplicated_core_hours": 91.0
+    }
+  }
+}

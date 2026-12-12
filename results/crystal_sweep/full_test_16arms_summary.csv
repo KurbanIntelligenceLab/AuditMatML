@@ -1,0 +1,321 @@
+pool_id,budget,arm,family,produces_shortlist,is_fdr_controlled,queries_spent,full_closure_relaxed,audited_hits,certified_size,true_certified,certified_recall_pct,mean_fdp_pct,empty_rate_pct,auditmatml_gain_over_arm_pct,auditmatml_gain_se_pct
+wbm_test_id_mptrj,10,unscreened_conformal,Valid-FDR,True,True,10.0,42.438,0.6,0.24,0.072,0.0156,10.8708,84.0,2.6269,0.2322
+wbm_test_id_mptrj,10,audit_transfer,Valid-FDR,True,True,10.0,35.828,7.593,11.938,10.168,2.1866,6.6796,44.0,0.4559,0.2259
+wbm_test_id_mptrj,10,fixed_top_k_conformal,Valid-FDR,True,True,10.0,25.477,8.785,20.163,17.688,3.8038,6.9497,37.25,-1.1613,0.2794
+wbm_test_id_mptrj,10,tuned_single_screen,Valid-FDR,True,True,10.0,35.66,8.717,41.18,35.502,7.6349,7.4319,37.75,-4.9925,0.4783
+wbm_test_id_mptrj,10,two_band_screen,Valid-FDR,True,True,10.0,27.94,9.15,26.212,23.282,5.007,5.8888,44.75,-2.3645,0.3202
+wbm_test_id_mptrj,10,robust_two_band,Valid-FDR,True,True,10.0,27.94,9.15,26.212,23.282,5.007,5.8888,44.75,-2.3645,0.3202
+wbm_test_id_mptrj,10,tilted_wcs,Valid-WCS,True,True,10.0,36.032,5.327,0.0,0.0,0.0,0.0,100.0,2.6425,0.2323
+wbm_test_id_mptrj,10,neyman_wcs,Valid-WCS,True,True,10.0,39.89,3.775,0.65,0.525,0.1129,0.0481,99.75,2.5296,0.2611
+wbm_test_id_mptrj,10,auditmatml,Valid-FDR,True,True,10.0,35.252,7.758,14.072,12.287,2.6425,6.4748,41.25,0.0,0.0
+wbm_test_id_mptrj,10,auditmatml_hybrid,Valid-FDR,True,True,10.0,35.66,8.717,41.03,35.377,7.6081,7.3784,38.25,-4.9656,0.4774
+wbm_test_id_mptrj,10,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,305.853,232.907,50.0876,22.4468,0.0,-47.4452,0.5249
+wbm_test_id_mptrj,10,plug_in_slice,Unguaranteed-Heuristic,True,False,10.0,42.438,0.6,169.067,99.748,21.4511,12.4607,54.0,-18.8086,1.4444
+wbm_test_id_mptrj,10,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,10.0,42.63,2.183,85.243,70.61,15.1849,13.7347,9.75,-12.5425,0.7878
+wbm_test_id_mptrj,10,active_ucb_conformal,Unguaranteed-Heuristic,True,False,10.0,38.615,4.987,0.05,0.035,0.0075,1.5,95.25,2.6349,0.2322
+wbm_test_id_mptrj,10,direct_score_to_dft,Physical-Unconstrained,False,False,10.0,22.0,8.0,0.0,0.0,0.0,,,,
+wbm_test_id_mptrj,10,sequential_greedy,Physical-Unconstrained,False,False,10.0,23.0,4.0,0.0,0.0,0.0,,,,
+wbm_test_ood_5f6p_mptrj,10,unscreened_conformal,Valid-FDR,True,True,10.0,63.69,1.083,0.427,0.13,0.0071,9.5931,83.0,1.3747,0.0822
+wbm_test_ood_5f6p_mptrj,10,audit_transfer,Valid-FDR,True,True,10.0,52.745,8.688,35.182,32.888,1.7942,4.3582,26.5,-0.4124,0.1434
+wbm_test_ood_5f6p_mptrj,10,fixed_top_k_conformal,Valid-FDR,True,True,10.0,26.892,10.0,40.0,40.0,2.1822,0.0,0.0,-0.8005,0.0822
+wbm_test_ood_5f6p_mptrj,10,tuned_single_screen,Valid-FDR,True,True,10.0,36.877,9.537,102.632,97.922,5.3422,3.3922,15.0,-3.9604,0.1605
+wbm_test_ood_5f6p_mptrj,10,two_band_screen,Valid-FDR,True,True,10.0,31.53,9.623,48.1,46.12,2.5161,3.3,0.0,-1.1343,0.0845
+wbm_test_ood_5f6p_mptrj,10,robust_two_band,Valid-FDR,True,True,10.0,31.53,9.623,48.1,46.12,2.5161,3.3,0.0,-1.1343,0.0845
+wbm_test_ood_5f6p_mptrj,10,tilted_wcs,Valid-WCS,True,True,10.0,58.532,5.705,0.0,0.0,0.0,0.0,100.0,1.3818,0.0822
+wbm_test_ood_5f6p_mptrj,10,neyman_wcs,Valid-WCS,True,True,10.0,60.305,4.822,0.0,0.0,0.0,0.0,100.0,1.3818,0.0822
+wbm_test_ood_5f6p_mptrj,10,auditmatml,Valid-FDR,True,True,10.0,38.977,8.58,26.512,25.328,1.3818,2.9302,21.75,0.0,0.0
+wbm_test_ood_5f6p_mptrj,10,auditmatml_hybrid,Valid-FDR,True,True,10.0,36.877,9.537,102.632,97.922,5.3422,3.3922,15.0,-3.9604,0.1605
+wbm_test_ood_5f6p_mptrj,10,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,713.168,632.188,34.4892,10.4809,0.0,-33.1075,0.3931
+wbm_test_ood_5f6p_mptrj,10,plug_in_slice,Unguaranteed-Heuristic,True,False,10.0,63.69,1.083,753.175,492.603,26.8741,12.9666,35.75,-25.4924,1.3757
+wbm_test_ood_5f6p_mptrj,10,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,10.0,63.542,3.033,426.103,366.317,19.9846,8.4619,0.75,-18.6028,0.7683
+wbm_test_ood_5f6p_mptrj,10,active_ucb_conformal,Unguaranteed-Heuristic,True,False,10.0,60.013,5.615,0.087,0.048,0.0026,2.7708,93.5,1.3792,0.0822
+wbm_test_ood_5f6p_mptrj,10,direct_score_to_dft,Physical-Unconstrained,False,False,10.0,41.0,10.0,0.0,0.0,0.0,,,,
+wbm_test_ood_5f6p_mptrj,10,sequential_greedy,Physical-Unconstrained,False,False,10.0,41.0,10.0,0.0,0.0,0.0,,,,
+oqmd_test_ood,10,unscreened_conformal,Valid-FDR,True,True,10.0,10.287,2.025,0.792,0.46,0.0784,9.2807,71.25,4.7445,0.2691
+oqmd_test_ood,10,audit_transfer,Valid-FDR,True,True,10.0,10.21,9.043,26.015,25.017,4.2619,3.0871,18.75,0.5609,0.2086
+oqmd_test_ood,10,fixed_top_k_conformal,Valid-FDR,True,True,10.0,10.32,9.803,32.505,31.703,5.4008,2.0062,8.5,-0.5779,0.2876
+oqmd_test_ood,10,tuned_single_screen,Valid-FDR,True,True,10.0,10.235,9.655,109.297,104.942,17.8778,3.4235,10.75,-13.0549,0.4742
+oqmd_test_ood,10,two_band_screen,Valid-FDR,True,True,10.0,10.15,9.94,47.78,46.84,7.9796,1.88,0.0,-3.1567,0.2653
+oqmd_test_ood,10,robust_two_band,Valid-FDR,True,True,10.0,10.15,9.94,47.78,46.84,7.9796,1.88,0.0,-3.1567,0.2653
+oqmd_test_ood,10,tilted_wcs,Valid-WCS,True,True,10.0,10.25,5.603,0.0,0.0,0.0,0.0,100.0,4.8228,0.2692
+oqmd_test_ood,10,neyman_wcs,Valid-WCS,True,True,10.0,10.285,6.207,0.0,0.0,0.0,0.0,100.0,4.8228,0.2692
+oqmd_test_ood,10,auditmatml,Valid-FDR,True,True,10.0,10.22,8.64,29.76,28.31,4.8228,4.0309,20.0,0.0,0.0
+oqmd_test_ood,10,auditmatml_hybrid,Valid-FDR,True,True,10.0,10.235,9.655,109.297,104.942,17.8778,3.4235,10.75,-13.0549,0.4742
+oqmd_test_ood,10,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,118.972,114.415,19.4915,3.7217,0.0,-14.6687,0.3624
+oqmd_test_ood,10,plug_in_slice,Unguaranteed-Heuristic,True,False,10.0,10.287,2.025,402.66,343.118,58.4527,9.5257,13.0,-53.6299,1.6917
+oqmd_test_ood,10,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,10.0,10.307,5.062,268.418,249.34,42.477,5.5083,0.0,-37.6542,1.1798
+oqmd_test_ood,10,active_ucb_conformal,Unguaranteed-Heuristic,True,False,10.0,10.31,7.173,0.598,0.35,0.0596,7.856,76.0,4.7632,0.2687
+oqmd_test_ood,10,direct_score_to_dft,Physical-Unconstrained,False,False,10.0,10.0,10.0,0.0,0.0,0.0,,,,
+oqmd_test_ood,10,sequential_greedy,Physical-Unconstrained,False,False,10.0,10.0,10.0,0.0,0.0,0.0,,,,
+gnome_heldout_test_ood,10,unscreened_conformal,Valid-FDR,True,True,10.0,10.655,7.135,172.465,124.62,5.2917,9.0308,49.25,-4.5463,1.0534
+gnome_heldout_test_ood,10,audit_transfer,Valid-FDR,True,True,10.0,10.488,9.245,19.335,18.242,0.7746,3.8334,25.0,-0.0292,0.0849
+gnome_heldout_test_ood,10,fixed_top_k_conformal,Valid-FDR,True,True,10.0,10.595,9.383,34.718,32.785,1.3921,4.8928,1.0,-0.6467,0.0849
+gnome_heldout_test_ood,10,tuned_single_screen,Valid-FDR,True,True,10.0,10.623,9.422,94.338,88.77,3.7694,4.4868,21.0,-3.024,0.146
+gnome_heldout_test_ood,10,two_band_screen,Valid-FDR,True,True,10.0,10.565,9.685,39.362,36.513,1.5504,5.7,0.0,-0.805,0.0848
+gnome_heldout_test_ood,10,robust_two_band,Valid-FDR,True,True,10.0,10.565,9.685,39.362,36.513,1.5504,5.7,0.0,-0.805,0.0848
+gnome_heldout_test_ood,10,tilted_wcs,Valid-WCS,True,True,10.0,10.625,7.888,0.0,0.0,0.0,0.0,100.0,0.7454,0.0833
+gnome_heldout_test_ood,10,neyman_wcs,Valid-WCS,True,True,10.0,10.64,7.785,0.0,0.0,0.0,0.0,100.0,0.7454,0.0833
+gnome_heldout_test_ood,10,auditmatml,Valid-FDR,True,True,10.0,10.572,8.22,19.517,17.555,0.7454,5.933,38.75,0.0,0.0
+gnome_heldout_test_ood,10,auditmatml_hybrid,Valid-FDR,True,True,10.0,10.623,9.422,94.36,88.795,3.7705,4.587,21.0,-3.0251,0.1458
+gnome_heldout_test_ood,10,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,131.08,123.918,5.2619,5.4506,0.0,-4.5165,0.1048
+gnome_heldout_test_ood,10,plug_in_slice,Unguaranteed-Heuristic,True,False,10.0,10.655,7.135,1102.247,869.082,36.9037,10.8496,22.0,-36.1583,1.7355
+gnome_heldout_test_ood,10,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,10.0,10.625,8.383,1369.71,1053.072,44.7165,17.9619,2.75,-43.971,1.5856
+gnome_heldout_test_ood,10,active_ucb_conformal,Unguaranteed-Heuristic,True,False,10.0,10.55,8.357,1079.03,778.967,33.0772,11.6073,47.25,-32.3317,2.3326
+gnome_heldout_test_ood,10,direct_score_to_dft,Physical-Unconstrained,False,False,10.0,11.0,10.0,0.0,0.0,0.0,,,,
+gnome_heldout_test_ood,10,sequential_greedy,Physical-Unconstrained,False,False,10.0,11.0,10.0,0.0,0.0,0.0,,,,
+Test-MacroMean (4 pools),10,unscreened_conformal,Valid-FDR,True,True,10.0,31.768,2.711,43.481,31.321,1.3482,9.6938,71.875,1.05,1.9908
+Test-MacroMean (4 pools),10,audit_transfer,Valid-FDR,True,True,10.0,27.318,8.642,23.117,21.579,2.2543,4.4896,28.562,0.1438,0.2256
+Test-MacroMean (4 pools),10,fixed_top_k_conformal,Valid-FDR,True,True,10.0,18.321,9.493,31.847,30.544,3.1947,3.4622,11.688,-0.7966,0.1302
+Test-MacroMean (4 pools),10,tuned_single_screen,Valid-FDR,True,True,10.0,23.349,9.333,86.862,81.784,8.6561,4.6836,21.125,-6.258,2.301
+Test-MacroMean (4 pools),10,two_band_screen,Valid-FDR,True,True,10.0,20.046,9.6,40.364,38.189,4.2633,4.1922,11.188,-1.8651,0.5459
+Test-MacroMean (4 pools),10,robust_two_band,Valid-FDR,True,True,10.0,20.046,9.6,40.364,38.189,4.2633,4.1922,11.188,-1.8651,0.5459
+Test-MacroMean (4 pools),10,tilted_wcs,Valid-WCS,True,True,10.0,28.86,6.131,0.0,0.0,0.0,0.0,100.0,2.3981,0.8992
+Test-MacroMean (4 pools),10,neyman_wcs,Valid-WCS,True,True,10.0,30.28,5.647,0.163,0.131,0.0282,0.012,99.938,2.3699,0.8971
+Test-MacroMean (4 pools),10,auditmatml,Valid-FDR,True,True,10.0,23.755,8.3,22.465,20.87,2.3981,4.8422,30.438,0.0,0.0
+Test-MacroMean (4 pools),10,auditmatml_hybrid,Valid-FDR,True,True,10.0,23.349,9.333,86.83,81.759,8.6496,4.6953,21.25,-6.2515,2.3021
+Test-MacroMean (4 pools),10,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,317.268,275.857,27.3325,10.525,0.0,-24.9345,9.556
+Test-MacroMean (4 pools),10,plug_in_slice,Unguaranteed-Heuristic,True,False,10.0,31.768,2.711,606.787,451.138,35.9204,11.4507,31.188,-33.5223,7.5952
+Test-MacroMean (4 pools),10,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,10.0,31.776,4.665,537.369,434.835,30.5907,11.4167,3.312,-28.1926,7.5021
+Test-MacroMean (4 pools),10,active_ucb_conformal,Unguaranteed-Heuristic,True,False,10.0,29.872,6.533,269.941,194.85,8.2867,5.9335,78.0,-5.8886,8.842
+Test-MacroMean (4 pools),10,direct_score_to_dft,Physical-Unconstrained,False,False,10.0,21.0,9.5,0.0,0.0,0.0,,,,
+Test-MacroMean (4 pools),10,sequential_greedy,Physical-Unconstrained,False,False,10.0,21.25,8.5,0.0,0.0,0.0,,,,
+wbm_test_id_mptrj,25,unscreened_conformal,Valid-FDR,True,True,25.0,105.65,1.45,0.362,0.18,0.0387,8.9292,80.25,10.0946,0.7941
+wbm_test_id_mptrj,25,audit_transfer,Valid-FDR,True,True,25.0,94.085,15.22,62.472,48.958,10.5285,9.3297,38.25,-0.3952,0.6182
+wbm_test_id_mptrj,25,fixed_top_k_conformal,Valid-FDR,True,True,25.0,86.028,21.723,46.593,40.72,8.757,8.2895,30.25,1.3763,0.7919
+wbm_test_id_mptrj,25,tuned_single_screen,Valid-FDR,True,True,25.0,94.703,17.668,67.805,54.127,11.6403,9.4411,36.0,-1.507,0.7936
+wbm_test_id_mptrj,25,two_band_screen,Valid-FDR,True,True,25.0,86.235,21.683,81.75,70.472,15.1554,9.0006,31.0,-5.022,0.8744
+wbm_test_id_mptrj,25,robust_two_band,Valid-FDR,True,True,25.0,86.235,21.683,81.75,70.472,15.1554,9.0006,31.0,-5.022,0.8744
+wbm_test_id_mptrj,25,tilted_wcs,Valid-WCS,True,True,25.0,93.19,13.328,0.268,0.242,0.0522,0.1397,98.5,10.0812,0.7951
+wbm_test_id_mptrj,25,neyman_wcs,Valid-WCS,True,True,25.0,94.345,12.102,1.705,1.278,0.2747,0.1247,99.5,9.8586,0.8261
+wbm_test_id_mptrj,25,auditmatml,Valid-FDR,True,True,25.0,91.86,16.47,58.523,47.12,10.1333,8.622,37.25,0.0,0.0
+wbm_test_id_mptrj,25,auditmatml_hybrid,Valid-FDR,True,True,25.0,95.938,16.942,62.28,49.865,10.7237,9.3879,36.5,-0.5903,0.807
+wbm_test_id_mptrj,25,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,305.618,232.817,50.0683,22.4201,0.0,-39.9349,0.905
+wbm_test_id_mptrj,25,plug_in_slice,Unguaranteed-Heuristic,True,False,25.0,105.65,1.45,179.597,128.955,27.7323,15.2732,23.5,-17.5989,1.4083
+wbm_test_id_mptrj,25,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,25.0,102.795,5.43,92.305,79.047,16.9995,14.6676,1.5,-6.8661,1.0274
+wbm_test_id_mptrj,25,active_ucb_conformal,Unguaranteed-Heuristic,True,False,25.0,95.002,13.275,0.045,0.037,0.0081,0.5,96.5,10.1253,0.7941
+wbm_test_id_mptrj,25,direct_score_to_dft,Physical-Unconstrained,False,False,25.0,60.0,23.0,0.0,0.0,0.0,,,,
+wbm_test_id_mptrj,25,sequential_greedy,Physical-Unconstrained,False,False,25.0,46.0,18.0,0.0,0.0,0.0,,,,
+wbm_test_ood_5f6p_mptrj,25,unscreened_conformal,Valid-FDR,True,True,25.0,154.03,2.515,0.943,0.42,0.0229,9.1235,77.5,18.2583,0.7501
+wbm_test_ood_5f6p_mptrj,25,audit_transfer,Valid-FDR,True,True,25.0,143.423,18.608,416.853,358.123,19.5375,8.1463,20.5,-1.2563,0.8393
+wbm_test_ood_5f6p_mptrj,25,fixed_top_k_conformal,Valid-FDR,True,True,25.0,74.39,24.038,90.04,86.377,4.7124,3.8112,0.0,13.5689,0.7485
+wbm_test_ood_5f6p_mptrj,25,tuned_single_screen,Valid-FDR,True,True,25.0,128.575,23.543,285.1,267.127,14.5732,5.3592,8.0,3.708,0.7123
+wbm_test_ood_5f6p_mptrj,25,two_band_screen,Valid-FDR,True,True,25.0,88.843,24.012,94.125,90.067,4.9137,2.705,37.25,13.3676,0.7698
+wbm_test_ood_5f6p_mptrj,25,robust_two_band,Valid-FDR,True,True,25.0,88.843,24.012,94.125,90.067,4.9137,2.705,37.25,13.3676,0.7698
+wbm_test_ood_5f6p_mptrj,25,tilted_wcs,Valid-WCS,True,True,25.0,140.47,14.295,0.315,0.315,0.0172,0.0,98.25,18.264,0.7509
+wbm_test_ood_5f6p_mptrj,25,neyman_wcs,Valid-WCS,True,True,25.0,143.352,13.91,17.308,12.11,0.6607,0.3215,98.75,17.6206,0.8039
+wbm_test_ood_5f6p_mptrj,25,auditmatml,Valid-FDR,True,True,25.0,137.567,19.955,371.577,335.095,18.2812,7.3019,16.75,0.0,0.0
+wbm_test_ood_5f6p_mptrj,25,auditmatml_hybrid,Valid-FDR,True,True,25.0,133.083,20.797,264.762,243.075,13.261,5.589,11.5,5.0202,0.7886
+wbm_test_ood_5f6p_mptrj,25,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,712.065,631.285,34.44,10.4704,0.0,-16.1588,0.8088
+wbm_test_ood_5f6p_mptrj,25,plug_in_slice,Unguaranteed-Heuristic,True,False,25.0,154.03,2.515,693.543,524.785,28.6298,11.9646,13.25,-10.3486,1.3835
+wbm_test_ood_5f6p_mptrj,25,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,25.0,153.38,7.645,453.502,406.192,22.16,8.0664,0.0,-3.8788,1.0002
+wbm_test_ood_5f6p_mptrj,25,active_ucb_conformal,Unguaranteed-Heuristic,True,False,25.0,147.903,14.898,0.128,0.098,0.0053,1.75,91.75,18.2759,0.7501
+wbm_test_ood_5f6p_mptrj,25,direct_score_to_dft,Physical-Unconstrained,False,False,25.0,75.0,25.0,0.0,0.0,0.0,,,,
+wbm_test_ood_5f6p_mptrj,25,sequential_greedy,Physical-Unconstrained,False,False,25.0,75.0,25.0,0.0,0.0,0.0,,,,
+oqmd_test_ood,25,unscreened_conformal,Valid-FDR,True,True,25.0,25.74,4.925,17.21,9.525,1.6227,9.4193,50.5,43.8884,1.6338
+oqmd_test_ood,25,audit_transfer,Valid-FDR,True,True,25.0,25.695,21.622,172.185,163.795,27.9037,4.0647,8.75,17.6073,1.461
+oqmd_test_ood,25,fixed_top_k_conformal,Valid-FDR,True,True,25.0,25.343,24.163,87.733,84.763,14.4399,3.0252,4.5,31.0711,1.5886
+oqmd_test_ood,25,tuned_single_screen,Valid-FDR,True,True,25.0,25.622,23.983,110.052,105.51,17.9744,3.7236,4.75,27.5366,1.5768
+oqmd_test_ood,25,two_band_screen,Valid-FDR,True,True,25.0,25.57,23.88,143.167,136.51,23.2555,4.4752,3.25,22.2555,1.5729
+oqmd_test_ood,25,robust_two_band,Valid-FDR,True,True,25.0,25.57,23.88,143.167,136.51,23.2555,4.4752,3.25,22.2555,1.5729
+oqmd_test_ood,25,tilted_wcs,Valid-WCS,True,True,25.0,25.738,14.502,0.135,0.135,0.023,0.0,99.25,45.4881,1.6126
+oqmd_test_ood,25,neyman_wcs,Valid-WCS,True,True,25.0,25.703,16.343,23.55,19.56,3.3322,0.6092,96.25,42.1789,1.8203
+oqmd_test_ood,25,auditmatml,Valid-FDR,True,True,25.0,25.725,20.33,293.873,267.15,45.5111,6.1692,13.5,0.0,0.0
+oqmd_test_ood,25,auditmatml_hybrid,Valid-FDR,True,True,25.0,25.812,18.465,276.27,245.375,41.8015,6.8821,22.75,3.7095,1.9344
+oqmd_test_ood,25,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,118.843,114.282,19.4689,3.7263,0.0,26.0422,1.6371
+oqmd_test_ood,25,plug_in_slice,Unguaranteed-Heuristic,True,False,25.0,25.74,4.925,459.31,408.15,69.5315,9.3689,0.25,-24.0204,1.7335
+oqmd_test_ood,25,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,25.0,25.775,12.63,324.608,302.418,51.5192,6.0532,0.0,-6.0081,1.9512
+oqmd_test_ood,25,active_ucb_conformal,Unguaranteed-Heuristic,True,False,25.0,25.727,17.948,1.188,0.922,0.1572,3.4087,69.25,45.3539,1.6124
+oqmd_test_ood,25,direct_score_to_dft,Physical-Unconstrained,False,False,25.0,25.0,25.0,0.0,0.0,0.0,,,,
+oqmd_test_ood,25,sequential_greedy,Physical-Unconstrained,False,False,25.0,25.0,25.0,0.0,0.0,0.0,,,,
+gnome_heldout_test_ood,25,unscreened_conformal,Valid-FDR,True,True,25.0,26.762,17.887,640.028,527.285,22.39,9.1225,26.25,-1.7426,1.4143
+gnome_heldout_test_ood,25,audit_transfer,Valid-FDR,True,True,25.0,26.54,23.113,217.942,206.428,8.7655,4.6717,11.75,11.882,1.2
+gnome_heldout_test_ood,25,fixed_top_k_conformal,Valid-FDR,True,True,25.0,26.135,23.852,80.882,76.695,3.2567,4.7696,2.75,17.3908,1.167
+gnome_heldout_test_ood,25,tuned_single_screen,Valid-FDR,True,True,25.0,26.712,23.43,155.78,146.162,6.2065,4.8154,14.25,14.441,1.1583
+gnome_heldout_test_ood,25,two_band_screen,Valid-FDR,True,True,25.0,26.585,23.555,132.982,125.207,5.3167,5.2708,9.75,15.3308,1.1675
+gnome_heldout_test_ood,25,robust_two_band,Valid-FDR,True,True,25.0,26.585,23.555,132.982,125.207,5.3167,5.2708,9.75,15.3308,1.1675
+gnome_heldout_test_ood,25,tilted_wcs,Valid-WCS,True,True,25.0,26.663,19.96,8.22,7.885,0.3348,0.0847,86.25,20.3126,1.1704
+gnome_heldout_test_ood,25,neyman_wcs,Valid-WCS,True,True,25.0,26.61,19.848,49.865,40.33,1.7125,0.5074,97.25,18.9349,1.2422
+gnome_heldout_test_ood,25,auditmatml,Valid-FDR,True,True,25.0,26.71,20.767,559.225,486.248,20.6475,6.512,20.25,0.0,0.0
+gnome_heldout_test_ood,25,auditmatml_hybrid,Valid-FDR,True,True,25.0,26.74,20.81,552.533,476.43,20.2306,6.802,25.0,0.4169,1.2843
+gnome_heldout_test_ood,25,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,130.83,123.69,5.2522,5.4409,0.0,15.3952,1.1627
+gnome_heldout_test_ood,25,plug_in_slice,Unguaranteed-Heuristic,True,False,25.0,26.762,17.887,747.322,626.735,26.613,7.6544,15.75,-5.9655,1.3622
+gnome_heldout_test_ood,25,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,25.0,26.773,20.622,1138.753,933.725,39.6486,13.6763,1.75,-19.0012,1.6781
+gnome_heldout_test_ood,25,active_ucb_conformal,Unguaranteed-Heuristic,True,False,25.0,26.793,20.973,748.505,590.545,25.0762,9.2374,34.25,-4.4288,2.1183
+gnome_heldout_test_ood,25,direct_score_to_dft,Physical-Unconstrained,False,False,25.0,26.0,25.0,0.0,0.0,0.0,,,,
+gnome_heldout_test_ood,25,sequential_greedy,Physical-Unconstrained,False,False,25.0,26.0,25.0,0.0,0.0,0.0,,,,
+Test-MacroMean (4 pools),25,unscreened_conformal,Valid-FDR,True,True,25.0,78.046,6.694,164.636,134.352,6.0186,9.1486,58.625,17.6247,9.6694
+Test-MacroMean (4 pools),25,audit_transfer,Valid-FDR,True,True,25.0,72.436,19.641,217.363,194.326,16.6838,6.5531,19.812,6.9594,4.6476
+Test-MacroMean (4 pools),25,fixed_top_k_conformal,Valid-FDR,True,True,25.0,52.974,23.444,76.312,72.139,7.7915,4.9739,9.375,15.8518,6.1152
+Test-MacroMean (4 pools),25,tuned_single_screen,Valid-FDR,True,True,25.0,68.903,22.156,154.684,143.232,12.5986,5.8348,15.75,11.0447,6.4219
+Test-MacroMean (4 pools),25,two_band_screen,Valid-FDR,True,True,25.0,56.808,23.282,113.006,105.564,12.1603,5.3629,20.312,11.483,5.8225
+Test-MacroMean (4 pools),25,robust_two_band,Valid-FDR,True,True,25.0,56.808,23.282,113.006,105.564,12.1603,5.3629,20.312,11.483,5.8225
+Test-MacroMean (4 pools),25,tilted_wcs,Valid-WCS,True,True,25.0,71.515,15.521,2.235,2.144,0.1068,0.0561,95.562,23.5365,7.6437
+Test-MacroMean (4 pools),25,neyman_wcs,Valid-WCS,True,True,25.0,72.502,15.551,23.107,18.319,1.495,0.3907,97.938,22.1482,6.9707
+Test-MacroMean (4 pools),25,auditmatml,Valid-FDR,True,True,25.0,70.466,19.38,320.799,283.903,23.6433,7.1513,21.938,0.0,0.0
+Test-MacroMean (4 pools),25,auditmatml_hybrid,Valid-FDR,True,True,25.0,70.393,19.254,288.961,253.686,21.5042,7.1653,23.938,2.1391,1.3286
+Test-MacroMean (4 pools),25,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,316.839,275.519,27.3073,10.5144,0.0,-3.6641,15.0483
+Test-MacroMean (4 pools),25,plug_in_slice,Unguaranteed-Heuristic,True,False,25.0,78.046,6.694,519.943,422.156,38.1266,11.0653,13.188,-14.4833,3.9824
+Test-MacroMean (4 pools),25,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,25.0,77.181,11.582,502.292,430.346,32.5818,10.6159,0.812,-8.9385,3.4125
+Test-MacroMean (4 pools),25,active_ucb_conformal,Unguaranteed-Heuristic,True,False,25.0,73.856,16.773,187.466,147.9,6.3117,3.724,72.938,17.3316,10.4546
+Test-MacroMean (4 pools),25,direct_score_to_dft,Physical-Unconstrained,False,False,25.0,46.5,24.5,0.0,0.0,0.0,,,,
+Test-MacroMean (4 pools),25,sequential_greedy,Physical-Unconstrained,False,False,25.0,43.0,23.25,0.0,0.0,0.0,,,,
+wbm_test_id_mptrj,50,unscreened_conformal,Valid-FDR,True,True,50.0,205.965,3.05,5.485,1.605,0.3452,10.7843,72.75,12.0231,0.8281
+wbm_test_id_mptrj,50,audit_transfer,Valid-FDR,True,True,50.0,187.385,29.288,68.2,55.318,11.8962,8.5116,38.25,0.472,0.7494
+wbm_test_id_mptrj,50,fixed_top_k_conformal,Valid-FDR,True,True,50.0,182.157,40.93,61.48,52.347,11.2575,8.5605,30.75,1.1108,0.7467
+wbm_test_id_mptrj,50,tuned_single_screen,Valid-FDR,True,True,50.0,191.745,31.655,76.41,62.947,13.5371,9.0467,33.25,-1.1688,0.6691
+wbm_test_id_mptrj,50,two_band_screen,Valid-FDR,True,True,50.0,187.757,38.212,36.875,30.31,6.5183,4.314,74.0,5.85,0.8074
+wbm_test_id_mptrj,50,robust_two_band,Valid-FDR,True,True,50.0,187.757,38.212,36.875,30.31,6.5183,4.314,74.0,5.85,0.8074
+wbm_test_id_mptrj,50,tilted_wcs,Valid-WCS,True,True,50.0,182.963,30.008,1.363,1.192,0.2565,0.3221,97.25,12.1118,0.7836
+wbm_test_id_mptrj,50,neyman_wcs,Valid-WCS,True,True,50.0,183.22,25.47,12.14,9.6,2.0645,0.984,95.0,10.3038,0.9271
+wbm_test_id_mptrj,50,auditmatml,Valid-FDR,True,True,50.0,188.525,29.95,69.94,57.513,12.3683,8.6027,36.75,0.0,0.0
+wbm_test_id_mptrj,50,auditmatml_hybrid,Valid-FDR,True,True,50.0,188.525,29.95,69.94,57.513,12.3683,8.6027,36.75,0.0,0.0
+wbm_test_id_mptrj,50,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,305.765,232.925,50.0914,22.4229,0.0,-37.7231,0.9337
+wbm_test_id_mptrj,50,plug_in_slice,Unguaranteed-Heuristic,True,False,50.0,205.965,3.05,196.605,149.577,32.1672,17.0365,7.75,-19.7989,1.2504
+wbm_test_id_mptrj,50,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,50.0,202.585,11.07,109.257,94.0,20.2151,13.4586,0.5,-7.8468,0.9597
+wbm_test_id_mptrj,50,active_ucb_conformal,Unguaranteed-Heuristic,True,False,50.0,187.593,26.665,0.1,0.083,0.0177,1.4375,91.5,12.3505,0.7859
+wbm_test_id_mptrj,50,direct_score_to_dft,Physical-Unconstrained,False,False,50.0,116.0,44.0,0.0,0.0,0.0,,,,
+wbm_test_id_mptrj,50,sequential_greedy,Physical-Unconstrained,False,False,50.0,118.0,38.0,0.0,0.0,0.0,,,,
+wbm_test_ood_5f6p_mptrj,50,unscreened_conformal,Valid-FDR,True,True,50.0,295.41,5.14,2.797,1.478,0.0806,10.1866,62.75,23.7051,0.8173
+wbm_test_ood_5f6p_mptrj,50,audit_transfer,Valid-FDR,True,True,50.0,274.627,35.4,505.842,441.62,24.0927,8.9278,15.25,-0.307,0.721
+wbm_test_ood_5f6p_mptrj,50,fixed_top_k_conformal,Valid-FDR,True,True,50.0,199.01,47.392,194.895,184.74,10.0786,5.1176,0.0,13.7072,0.809
+wbm_test_ood_5f6p_mptrj,50,tuned_single_screen,Valid-FDR,True,True,50.0,267.905,43.855,537.43,482.575,26.3271,8.3728,8.5,-2.5413,0.7383
+wbm_test_ood_5f6p_mptrj,50,two_band_screen,Valid-FDR,True,True,50.0,220.512,46.947,281.125,262.295,14.3096,6.2907,6.0,9.4761,0.8156
+wbm_test_ood_5f6p_mptrj,50,robust_two_band,Valid-FDR,True,True,50.0,199.475,47.352,289.387,269.74,14.7158,6.6378,1.25,9.07,0.8086
+wbm_test_ood_5f6p_mptrj,50,tilted_wcs,Valid-WCS,True,True,50.0,271.642,29.59,45.688,41.315,2.254,0.8472,88.5,21.5318,0.8716
+wbm_test_ood_5f6p_mptrj,50,neyman_wcs,Valid-WCS,True,True,50.0,273.098,29.767,97.743,80.942,4.4158,1.5955,89.25,19.3699,1.0692
+wbm_test_ood_5f6p_mptrj,50,auditmatml,Valid-FDR,True,True,50.0,271.772,37.8,495.647,435.993,23.7857,8.4252,14.0,0.0,0.0
+wbm_test_ood_5f6p_mptrj,50,auditmatml_hybrid,Valid-FDR,True,True,50.0,271.772,37.8,495.647,435.993,23.7857,8.4252,14.0,0.0,0.0
+wbm_test_ood_5f6p_mptrj,50,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,713.09,631.977,34.4778,10.501,0.0,-10.692,0.8899
+wbm_test_ood_5f6p_mptrj,50,plug_in_slice,Unguaranteed-Heuristic,True,False,50.0,295.41,5.14,572.98,474.935,25.9103,9.6678,3.75,-2.1245,1.2212
+wbm_test_ood_5f6p_mptrj,50,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,50.0,293.902,15.175,500.935,454.368,24.7882,7.8541,0.0,-1.0025,0.9985
+wbm_test_ood_5f6p_mptrj,50,active_ucb_conformal,Unguaranteed-Heuristic,True,False,50.0,280.555,29.63,0.203,0.185,0.0101,1.625,85.5,23.7756,0.8167
+wbm_test_ood_5f6p_mptrj,50,direct_score_to_dft,Physical-Unconstrained,False,False,50.0,135.0,50.0,0.0,0.0,0.0,,,,
+wbm_test_ood_5f6p_mptrj,50,sequential_greedy,Physical-Unconstrained,False,False,50.0,135.0,50.0,0.0,0.0,0.0,,,,
+oqmd_test_ood,50,unscreened_conformal,Valid-FDR,True,True,50.0,51.468,9.863,238.118,198.785,33.8646,8.7482,27.5,22.8194,2.2092
+oqmd_test_ood,50,audit_transfer,Valid-FDR,True,True,50.0,51.375,43.365,241.398,227.012,38.6733,5.4012,2.5,18.0106,1.5914
+oqmd_test_ood,50,fixed_top_k_conformal,Valid-FDR,True,True,50.0,51.447,47.617,193.468,184.075,31.3586,4.7367,0.75,25.3254,1.5601
+oqmd_test_ood,50,tuned_single_screen,Valid-FDR,True,True,50.0,51.205,47.712,147.345,140.7,23.9693,4.4465,0.25,32.7147,1.5707
+oqmd_test_ood,50,two_band_screen,Valid-FDR,True,True,50.0,51.182,47.47,148.875,142.428,24.2636,4.2983,0.75,32.4204,1.5761
+oqmd_test_ood,50,robust_two_band,Valid-FDR,True,True,50.0,51.182,47.47,148.875,142.428,24.2636,4.2983,0.75,32.4204,1.5761
+oqmd_test_ood,50,tilted_wcs,Valid-WCS,True,True,50.0,51.515,28.995,50.495,44.873,7.6444,1.1832,86.75,49.0396,1.946
+oqmd_test_ood,50,neyman_wcs,Valid-WCS,True,True,50.0,51.432,33.925,78.623,67.96,11.5775,1.848,84.75,45.1065,2.0892
+oqmd_test_ood,50,auditmatml,Valid-FDR,True,True,50.0,51.617,34.285,373.723,332.735,56.684,8.1149,8.75,0.0,0.0
+oqmd_test_ood,50,auditmatml_hybrid,Valid-FDR,True,True,50.0,51.617,34.285,373.723,332.735,56.684,8.1149,8.75,0.0,0.0
+oqmd_test_ood,50,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,118.817,114.23,19.46,3.7508,0.0,37.224,1.589
+oqmd_test_ood,50,plug_in_slice,Unguaranteed-Heuristic,True,False,50.0,51.468,9.863,469.558,423.225,72.0997,8.9054,0.0,-15.4157,1.4856
+oqmd_test_ood,50,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,50.0,51.432,25.332,350.598,325.865,55.5136,6.505,0.0,1.1704,1.7604
+oqmd_test_ood,50,active_ucb_conformal,Unguaranteed-Heuristic,True,False,50.0,51.58,35.498,7.928,6.407,1.0916,2.9402,56.25,55.5924,1.633
+oqmd_test_ood,50,direct_score_to_dft,Physical-Unconstrained,False,False,50.0,50.0,49.0,0.0,0.0,0.0,,,,
+oqmd_test_ood,50,sequential_greedy,Physical-Unconstrained,False,False,50.0,51.0,48.0,0.0,0.0,0.0,,,,
+gnome_heldout_test_ood,50,unscreened_conformal,Valid-FDR,True,True,50.0,53.682,35.938,850.742,736.63,31.2794,8.6639,18.0,0.1994,1.0105
+gnome_heldout_test_ood,50,audit_transfer,Valid-FDR,True,True,50.0,53.42,46.09,549.61,517.732,21.9844,5.3061,5.5,9.4944,1.0894
+gnome_heldout_test_ood,50,fixed_top_k_conformal,Valid-FDR,True,True,50.0,53.195,47.115,189.115,177.507,7.5375,5.9772,0.25,23.9413,1.0498
+gnome_heldout_test_ood,50,tuned_single_screen,Valid-FDR,True,True,50.0,52.972,46.992,140.8,132.22,5.6144,5.8973,0.0,25.8643,1.0537
+gnome_heldout_test_ood,50,two_band_screen,Valid-FDR,True,True,50.0,53.367,46.712,147.0,138.398,5.8768,5.735,2.0,25.602,1.0555
+gnome_heldout_test_ood,50,robust_two_band,Valid-FDR,True,True,50.0,53.367,46.712,147.0,138.398,5.8768,5.735,2.0,25.602,1.0555
+gnome_heldout_test_ood,50,tilted_wcs,Valid-WCS,True,True,50.0,53.31,39.148,65.397,58.148,2.4691,1.3377,79.0,29.0097,1.1452
+gnome_heldout_test_ood,50,neyman_wcs,Valid-WCS,True,True,50.0,53.455,39.502,343.908,292.192,12.4073,3.2442,75.75,19.0714,1.5379
+gnome_heldout_test_ood,50,auditmatml,Valid-FDR,True,True,50.0,53.75,40.07,839.388,741.325,31.4788,8.1433,15.0,0.0,0.0
+gnome_heldout_test_ood,50,auditmatml_hybrid,Valid-FDR,True,True,50.0,53.75,40.07,839.388,741.325,31.4788,8.1433,15.0,0.0,0.0
+gnome_heldout_test_ood,50,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,130.99,123.85,5.259,5.4373,0.0,26.2197,1.0628
+gnome_heldout_test_ood,50,plug_in_slice,Unguaranteed-Heuristic,True,False,50.0,53.682,35.938,610.385,540.055,22.9323,6.5724,8.75,8.5465,1.0359
+gnome_heldout_test_ood,50,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,50.0,53.63,41.66,1070.372,910.39,38.6577,11.3558,0.75,-7.179,1.4988
+gnome_heldout_test_ood,50,active_ucb_conformal,Unguaranteed-Heuristic,True,False,50.0,53.565,42.758,945.405,739.8,31.414,9.4832,34.25,0.0648,2.061
+gnome_heldout_test_ood,50,direct_score_to_dft,Physical-Unconstrained,False,False,50.0,53.0,47.0,0.0,0.0,0.0,,,,
+gnome_heldout_test_ood,50,sequential_greedy,Physical-Unconstrained,False,False,50.0,53.0,48.0,0.0,0.0,0.0,,,,
+Test-MacroMean (4 pools),50,unscreened_conformal,Valid-FDR,True,True,50.0,151.631,13.498,274.286,234.625,16.3925,9.5958,45.25,14.6867,5.511
+Test-MacroMean (4 pools),50,audit_transfer,Valid-FDR,True,True,50.0,141.702,38.536,341.263,310.421,24.1617,7.0367,15.375,6.9175,4.315
+Test-MacroMean (4 pools),50,fixed_top_k_conformal,Valid-FDR,True,True,50.0,121.452,45.764,159.739,149.667,15.058,6.098,7.938,16.0212,5.6048
+Test-MacroMean (4 pools),50,tuned_single_screen,Valid-FDR,True,True,50.0,140.957,42.553,225.496,204.611,17.362,6.9408,10.5,13.7172,9.1031
+Test-MacroMean (4 pools),50,two_band_screen,Valid-FDR,True,True,50.0,128.204,44.835,153.469,143.358,12.7421,5.1595,20.688,18.3371,6.3611
+Test-MacroMean (4 pools),50,robust_two_band,Valid-FDR,True,True,50.0,122.945,44.936,155.534,145.219,12.8436,5.2463,19.5,18.2356,6.4089
+Test-MacroMean (4 pools),50,tilted_wcs,Valid-WCS,True,True,50.0,139.858,31.935,40.736,36.382,3.156,0.9225,87.875,27.9232,7.8418
+Test-MacroMean (4 pools),50,neyman_wcs,Valid-WCS,True,True,50.0,140.301,32.166,133.103,112.673,7.6163,1.9179,86.188,23.4629,7.5147
+Test-MacroMean (4 pools),50,auditmatml,Valid-FDR,True,True,50.0,141.416,35.526,444.674,391.892,31.0792,8.3215,18.625,0.0,0.0
+Test-MacroMean (4 pools),50,auditmatml_hybrid,Valid-FDR,True,True,50.0,141.416,35.526,444.674,391.892,31.0792,8.3215,18.625,0.0,0.0
+Test-MacroMean (4 pools),50,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,317.166,275.745,27.3221,10.528,0.0,3.7571,17.2095
+Test-MacroMean (4 pools),50,plug_in_slice,Unguaranteed-Heuristic,True,False,50.0,151.631,13.498,462.382,396.948,38.2774,10.5455,5.062,-7.1982,6.4546
+Test-MacroMean (4 pools),50,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,50.0,150.387,23.309,507.791,446.156,34.7936,9.7934,0.312,-3.7145,2.2416
+Test-MacroMean (4 pools),50,active_ucb_conformal,Unguaranteed-Heuristic,True,False,50.0,143.323,33.638,238.409,186.619,8.1334,3.8715,66.875,22.9458,11.9104
+Test-MacroMean (4 pools),50,direct_score_to_dft,Physical-Unconstrained,False,False,50.0,88.5,47.5,0.0,0.0,0.0,,,,
+Test-MacroMean (4 pools),50,sequential_greedy,Physical-Unconstrained,False,False,50.0,89.25,46.0,0.0,0.0,0.0,,,,
+wbm_test_id_mptrj,100,unscreened_conformal,Valid-FDR,True,True,100.0,387.195,6.02,10.25,5.355,1.1516,12.4128,59.0,11.8871,0.7908
+wbm_test_id_mptrj,100,audit_transfer,Valid-FDR,True,True,100.0,364.405,49.153,63.562,52.795,11.3538,8.8667,35.0,1.6849,0.6777
+wbm_test_id_mptrj,100,fixed_top_k_conformal,Valid-FDR,True,True,100.0,366.625,63.347,65.688,55.38,11.9097,8.8914,30.5,1.129,0.7007
+wbm_test_id_mptrj,100,tuned_single_screen,Valid-FDR,True,True,100.0,363.808,39.568,74.125,61.108,13.1414,9.1954,32.75,-0.1027,0.6342
+wbm_test_id_mptrj,100,two_band_screen,Valid-FDR,True,True,100.0,357.248,62.63,11.25,8.562,1.8414,1.075,95.5,11.1973,0.7259
+wbm_test_id_mptrj,100,robust_two_band,Valid-FDR,True,True,100.0,357.248,62.63,31.25,23.922,5.1446,2.931,87.5,7.8941,0.8288
+wbm_test_id_mptrj,100,tilted_wcs,Valid-WCS,True,True,100.0,360.248,59.195,19.282,15.315,3.2935,2.1695,87.75,9.7452,0.9083
+wbm_test_id_mptrj,100,neyman_wcs,Valid-WCS,True,True,100.0,361.183,49.945,18.115,14.1,3.0323,1.8169,88.5,10.0065,0.8616
+wbm_test_id_mptrj,100,auditmatml,Valid-FDR,True,True,100.0,366.373,51.455,73.192,60.63,13.0387,9.1019,31.75,0.0,0.0
+wbm_test_id_mptrj,100,auditmatml_hybrid,Valid-FDR,True,True,100.0,366.373,51.455,73.192,60.63,13.0387,9.1019,31.75,0.0,0.0
+wbm_test_id_mptrj,100,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,306.053,233.072,50.1231,22.428,0.0,-37.0844,0.9169
+wbm_test_id_mptrj,100,plug_in_slice,Unguaranteed-Heuristic,True,False,100.0,387.195,6.02,193.47,152.375,32.7688,17.066,1.5,-19.7301,1.0643
+wbm_test_id_mptrj,100,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,100.0,386.012,22.043,112.157,97.263,20.9167,11.9213,0.0,-7.878,0.8511
+wbm_test_id_mptrj,100,active_ucb_conformal,Unguaranteed-Heuristic,True,False,100.0,358.2,53.545,0.163,0.147,0.0317,0.7396,91.25,13.007,0.7348
+wbm_test_id_mptrj,100,direct_score_to_dft,Physical-Unconstrained,False,False,100.0,284.0,90.0,0.0,0.0,0.0,,,,
+wbm_test_id_mptrj,100,sequential_greedy,Physical-Unconstrained,False,False,100.0,287.0,85.0,0.0,0.0,0.0,,,,
+wbm_test_ood_5f6p_mptrj,100,unscreened_conformal,Valid-FDR,True,True,100.0,550.975,10.158,54.89,33.083,1.8048,9.7654,53.75,25.2473,0.8176
+wbm_test_ood_5f6p_mptrj,100,audit_transfer,Valid-FDR,True,True,100.0,511.947,66.918,551.94,488.19,26.6334,9.5788,6.25,0.4187,0.6385
+wbm_test_ood_5f6p_mptrj,100,fixed_top_k_conformal,Valid-FDR,True,True,100.0,443.155,93.455,382.173,357.752,19.5173,6.2415,0.0,7.5348,0.677
+wbm_test_ood_5f6p_mptrj,100,tuned_single_screen,Valid-FDR,True,True,100.0,517.322,69.513,582.438,514.065,28.045,9.6784,7.25,-0.9929,0.5481
+wbm_test_ood_5f6p_mptrj,100,two_band_screen,Valid-FDR,True,True,100.0,457.118,90.49,412.125,370.723,20.2249,6.9949,30.0,6.8272,0.8218
+wbm_test_ood_5f6p_mptrj,100,robust_two_band,Valid-FDR,True,True,100.0,426.235,93.2,479.0,443.22,24.18,7.1945,3.5,2.8721,0.722
+wbm_test_ood_5f6p_mptrj,100,tilted_wcs,Valid-WCS,True,True,100.0,503.688,59.928,243.525,210.505,11.4842,4.1696,61.5,15.5679,1.1239
+wbm_test_ood_5f6p_mptrj,100,neyman_wcs,Valid-WCS,True,True,100.0,503.075,61.093,185.518,161.925,8.8339,2.9405,71.75,18.2182,1.0622
+wbm_test_ood_5f6p_mptrj,100,auditmatml,Valid-FDR,True,True,100.0,505.402,70.073,562.37,495.865,27.0521,9.3007,6.5,0.0,0.0
+wbm_test_ood_5f6p_mptrj,100,auditmatml_hybrid,Valid-FDR,True,True,100.0,505.402,70.073,562.37,495.865,27.0521,9.3007,6.5,0.0,0.0
+wbm_test_ood_5f6p_mptrj,100,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,713.222,632.058,34.4821,10.4918,0.0,-7.43,0.8158
+wbm_test_ood_5f6p_mptrj,100,plug_in_slice,Unguaranteed-Heuristic,True,False,100.0,550.975,10.158,486.238,427.47,23.3208,8.1064,1.0,3.7313,0.9774
+wbm_test_ood_5f6p_mptrj,100,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,100.0,549.725,30.297,497.365,454.337,24.7866,7.6551,0.0,2.2655,0.8405
+wbm_test_ood_5f6p_mptrj,100,active_ucb_conformal,Unguaranteed-Heuristic,True,False,100.0,521.93,60.31,0.32,0.292,0.016,1.1103,86.25,27.0361,0.6864
+wbm_test_ood_5f6p_mptrj,100,direct_score_to_dft,Physical-Unconstrained,False,False,100.0,224.0,96.0,0.0,0.0,0.0,,,,
+wbm_test_ood_5f6p_mptrj,100,sequential_greedy,Physical-Unconstrained,False,False,100.0,242.0,94.0,0.0,0.0,0.0,,,,
+oqmd_test_ood,100,unscreened_conformal,Valid-FDR,True,True,100.0,102.685,19.608,360.045,310.368,52.8735,8.9904,16.0,10.0468,1.8459
+oqmd_test_ood,100,audit_transfer,Valid-FDR,True,True,100.0,102.755,76.535,405.433,365.585,62.2802,8.6951,2.25,0.6401,1.1608
+oqmd_test_ood,100,fixed_top_k_conformal,Valid-FDR,True,True,100.0,102.927,91.925,375.535,346.913,59.0992,7.3817,0.5,3.8211,1.2612
+oqmd_test_ood,100,tuned_single_screen,Valid-FDR,True,True,100.0,102.203,93.655,199.162,187.56,31.9523,5.8133,0.0,30.9681,1.3503
+oqmd_test_ood,100,two_band_screen,Valid-FDR,True,True,100.0,102.08,92.945,173.0,163.76,27.8978,5.2183,0.0,35.0226,1.3487
+oqmd_test_ood,100,robust_two_band,Valid-FDR,True,True,100.0,102.08,92.945,173.0,163.76,27.8978,5.2183,0.0,35.0226,1.3487
+oqmd_test_ood,100,tilted_wcs,Valid-WCS,True,True,100.0,102.85,57.215,255.173,225.155,38.3569,5.902,41.75,24.5635,2.3061
+oqmd_test_ood,100,neyman_wcs,Valid-WCS,True,True,100.0,102.903,67.427,114.255,102.382,17.4417,2.5266,72.25,45.4787,2.0274
+oqmd_test_ood,100,auditmatml,Valid-FDR,True,True,100.0,102.772,57.812,416.24,369.342,62.9204,9.1276,6.0,0.0,0.0
+oqmd_test_ood,100,auditmatml_hybrid,Valid-FDR,True,True,100.0,102.772,57.812,416.24,369.342,62.9204,9.1276,6.0,0.0,0.0
+oqmd_test_ood,100,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,118.95,114.377,19.4851,3.7357,0.0,43.4353,1.3776
+oqmd_test_ood,100,plug_in_slice,Unguaranteed-Heuristic,True,False,100.0,102.685,19.608,482.202,435.25,74.1482,9.0933,0.0,-11.2279,1.2284
+oqmd_test_ood,100,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,100.0,102.855,50.835,358.303,332.57,56.6559,6.8373,0.0,6.2645,1.4153
+oqmd_test_ood,100,active_ucb_conformal,Unguaranteed-Heuristic,True,False,100.0,102.858,71.29,84.332,78.838,13.4306,3.0741,39.25,49.4898,1.6911
+oqmd_test_ood,100,direct_score_to_dft,Physical-Unconstrained,False,False,100.0,100.0,96.0,0.0,0.0,0.0,,,,
+oqmd_test_ood,100,sequential_greedy,Physical-Unconstrained,False,False,100.0,101.0,95.0,0.0,0.0,0.0,,,,
+gnome_heldout_test_ood,100,unscreened_conformal,Valid-FDR,True,True,100.0,106.925,72.043,990.673,873.645,37.0975,9.086,9.75,-1.1601,0.7016
+gnome_heldout_test_ood,100,audit_transfer,Valid-FDR,True,True,100.0,107.115,82.78,1013.76,903.308,38.357,9.4112,3.25,-2.4196,0.7704
+gnome_heldout_test_ood,100,fixed_top_k_conformal,Valid-FDR,True,True,100.0,106.37,95.235,399.988,379.755,16.1255,5.0582,0.0,19.8119,0.8795
+gnome_heldout_test_ood,100,tuned_single_screen,Valid-FDR,True,True,100.0,106.282,94.815,198.377,187.593,7.9657,5.4231,0.0,27.9717,0.876
+gnome_heldout_test_ood,100,two_band_screen,Valid-FDR,True,True,100.0,106.642,95.168,200.0,188.833,8.0184,5.5838,0.0,27.919,0.8792
+gnome_heldout_test_ood,100,robust_two_band,Valid-FDR,True,True,100.0,106.642,95.168,200.0,188.833,8.0184,5.5838,0.0,27.919,0.8792
+gnome_heldout_test_ood,100,tilted_wcs,Valid-WCS,True,True,100.0,106.498,79.123,392.723,345.553,14.6731,4.6422,47.0,21.2642,1.2837
+gnome_heldout_test_ood,100,neyman_wcs,Valid-WCS,True,True,100.0,106.715,78.942,465.255,410.027,17.4109,4.26,60.25,18.5264,1.4355
+gnome_heldout_test_ood,100,auditmatml,Valid-FDR,True,True,100.0,106.692,76.897,953.585,846.325,35.9374,8.8339,11.25,0.0,0.0
+gnome_heldout_test_ood,100,auditmatml_hybrid,Valid-FDR,True,True,100.0,106.692,76.897,953.585,846.325,35.9374,8.8339,11.25,0.0,0.0
+gnome_heldout_test_ood,100,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,130.91,123.748,5.2547,5.4586,0.0,30.6827,0.8801
+gnome_heldout_test_ood,100,plug_in_slice,Unguaranteed-Heuristic,True,False,100.0,106.925,72.043,487.02,447.88,19.0183,5.8502,1.5,16.9191,0.8296
+gnome_heldout_test_ood,100,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,100.0,106.835,83.35,962.145,842.778,35.7867,10.0312,0.0,0.1506,1.1449
+gnome_heldout_test_ood,100,active_ucb_conformal,Unguaranteed-Heuristic,True,False,100.0,107.045,87.0,917.303,718.36,30.5036,8.7708,33.75,5.4338,2.0792
+gnome_heldout_test_ood,100,direct_score_to_dft,Physical-Unconstrained,False,False,100.0,103.0,95.0,0.0,0.0,0.0,,,,
+gnome_heldout_test_ood,100,sequential_greedy,Physical-Unconstrained,False,False,100.0,105.0,91.0,0.0,0.0,0.0,,,,
+Test-MacroMean (4 pools),100,unscreened_conformal,Valid-FDR,True,True,100.0,286.945,26.957,353.964,305.613,23.2319,10.0636,34.625,11.5053,5.4124
+Test-MacroMean (4 pools),100,audit_transfer,Valid-FDR,True,True,100.0,271.555,68.846,508.674,452.469,34.6561,9.138,11.688,0.081,0.8781
+Test-MacroMean (4 pools),100,fixed_top_k_conformal,Valid-FDR,True,True,100.0,254.769,85.99,305.846,284.95,26.6629,6.8932,7.75,8.0742,4.127
+Test-MacroMean (4 pools),100,tuned_single_screen,Valid-FDR,True,True,100.0,272.404,74.388,263.526,237.581,20.2761,7.5275,10.0,14.4611,8.6888
+Test-MacroMean (4 pools),100,two_band_screen,Valid-FDR,True,True,100.0,255.772,85.308,199.094,182.97,14.4956,4.718,31.375,20.2415,6.703
+Test-MacroMean (4 pools),100,robust_two_band,Valid-FDR,True,True,100.0,248.051,85.986,220.812,204.934,16.3102,5.2319,22.75,18.4269,7.7374
+Test-MacroMean (4 pools),100,tilted_wcs,Valid-WCS,True,True,100.0,268.321,63.865,227.676,199.132,16.9519,4.2208,59.5,17.7852,3.261
+Test-MacroMean (4 pools),100,neyman_wcs,Valid-WCS,True,True,100.0,268.469,64.352,195.786,172.108,11.6797,2.886,73.188,23.0574,7.7298
+Test-MacroMean (4 pools),100,auditmatml,Valid-FDR,True,True,100.0,270.31,64.059,501.347,443.041,34.7371,9.091,13.875,0.0,0.0
+Test-MacroMean (4 pools),100,auditmatml_hybrid,Valid-FDR,True,True,100.0,270.31,64.059,501.347,443.041,34.7371,9.091,13.875,0.0,0.0
+Test-MacroMean (4 pools),100,source_conformal,Borrowed-CP,True,False,0.0,0.0,0.0,317.284,275.814,27.3362,10.5285,0.0,7.4009,18.3472
+Test-MacroMean (4 pools),100,plug_in_slice,Unguaranteed-Heuristic,True,False,100.0,286.945,26.957,412.232,365.744,37.314,10.029,1.0,-2.5769,8.1084
+Test-MacroMean (4 pools),100,empirical_bayes_lfdr,Unguaranteed-Heuristic,True,False,100.0,286.357,46.631,482.493,431.737,34.5365,9.1112,0.0,0.2006,2.9763
+Test-MacroMean (4 pools),100,active_ucb_conformal,Unguaranteed-Heuristic,True,False,100.0,272.508,68.036,250.529,199.409,10.9955,3.4237,62.625,23.7417,9.6791
+Test-MacroMean (4 pools),100,direct_score_to_dft,Physical-Unconstrained,False,False,100.0,177.75,94.25,0.0,0.0,0.0,,,,
+Test-MacroMean (4 pools),100,sequential_greedy,Physical-Unconstrained,False,False,100.0,183.75,91.25,0.0,0.0,0.0,,,,

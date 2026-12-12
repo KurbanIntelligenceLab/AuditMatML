@@ -1,0 +1,57 @@
+{
+  "source_release": {
+    "gnome_summary_url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/stable_materials_summary.csv",
+    "gnome_summary_sha256": "c37bffb9dd6c51d38d259a2d340ecf796194729f656d474828512390db1ff0c9",
+    "gnome_summary_rows": 554054,
+    "gnome_by_id_url": "https://storage.googleapis.com/gdm_materials_discovery/gnome_data/by_id.zip",
+    "gnome_by_id_sha256": "2020b4a5012c526184be1e3771b69a658d9ab8359fb721fdfbcbc722cbaba397",
+    "gbrv_tar_url": "https://www.physics.rutgers.edu/gbrv/all_pbe_UPF_v1.5.tar.gz",
+    "gbrv_tar_sha256": "4ebfeaa4c9d916c1ac2da6e89ec888fdffce096714f1956db01fea5ec9c9e4f0"
+  },
+  "stratum_le_8_sites": {
+    "raw_nsites_le_8": 24262,
+    "not_in_gnome_matched": 17767,
+    "bridged_39_elements_non_magnetic": 1482,
+    "outside_prior_datasets": 1101,
+    "after_excluding_historical_1101_pool4": 0,
+    "exhausted": true
+  },
+  "stratum_9_to_12_sites": {
+    "raw_nsites_9_to_12": 83206,
+    "not_in_gnome_matched": 77676,
+    "bridged_39_elements_non_magnetic": 3923,
+    "outside_prior_datasets_wbm45_alex_oqmd_holdout": 3233,
+    "outside_wbm_train_steps_1_to_3": 2973,
+    "not_in_historical_pool4_ids": 2973,
+    "private_subsystem_closure_firewalled": 485,
+    "mp2020_dropped_in_closure": [
+      "gnome-7dd1729dac"
+    ],
+    "structure_matcher_historical_equivalents": [],
+    "structure_matcher_internal_duplicates": [],
+    "qualified_eligible_targets": 484,
+    "salted_hash_salt": "auditmatml-natcomm-challenge-v1",
+    "selected_challenge_targets": 484,
+    "selected_unique_chemical_systems": 366,
+    "outside_selectable_private_competitors": 204,
+    "total_private_structures_in_hull": 688,
+    "frozen_public_mp_reference_phases": 4606,
+    "formula_or_structure_overlap_with_mp_wbm_alex_oqmd_pool4": 0,
+    "mean_private_closure_size_per_target": 3.566,
+    "nsites_distribution_targets": {
+      "9": 140,
+      "10": 66,
+      "11": 42,
+      "12": 236
+    }
+  },
+  "threshold_decision": {
+    "N_eligible": 484,
+    "rule": ">=716 -> B=110; 326..715 -> B=50; <326 -> halt",
+    "selected_branch": "N_326_to_715_budget_50",
+    "budget_per_arm": 50,
+    "q": 0.1,
+    "compression_ratio_N_over_B": 9.68,
+    "exercises_adaptive_pilot": true
+  }
+}
