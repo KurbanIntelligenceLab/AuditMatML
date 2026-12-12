@@ -1,0 +1,17 @@
+target_idx,id,system,std_cache_key,tight_cache_key,std_e_hull_signed_ev_atom,tight_e_hull_signed_ev_atom,delta_e_hull_mev_atom,std_label,tight_label,label_concordant,tight_resolved,tight_core_hours_target
+380,gnome-62f0e57d3e,Ir-P-Pd,cand_gnome-62f0e57d3e,tight_cand_gnome-62f0e57d3e,-1.9e-05,0.000703,0.722,1,0.0,False,True,1.186381
+142,gnome-e78131dca9,Hf-W-Zr,cand_gnome-e78131dca9,tight_cand_gnome-e78131dca9,-4.2e-05,,,1,,,False,8.711284
+299,gnome-39ee0394b6,Hf-Nb-P-Ti-Zr,cand_gnome-39ee0394b6,tight_cand_gnome-39ee0394b6,-6.6e-05,-3.6e-05,0.029,1,1.0,True,True,1.294516
+2,gnome-f212f1f43e,Nb-P-Rh-Ti,cand_gnome-f212f1f43e,tight_cand_gnome-f212f1f43e,6.9e-05,-0.000516,-0.584,0,1.0,False,True,1.292079
+341,gnome-1168609241,Al-Ga-Pd-Sn,cand_gnome-1168609241,tight_cand_gnome-1168609241,-9e-05,0.0019,1.99,1,0.0,False,True,3.56297
+429,gnome-53a25e4020,Al-Re-Sc-Zr,cand_gnome-53a25e4020,tight_cand_gnome-53a25e4020,0.000102,0.00014,0.038,0,0.0,True,True,2.23657
+182,gnome-a839d14ad6,Hf-Nb-P-Ti-Zr,cand_gnome-a839d14ad6,tight_cand_gnome-a839d14ad6,-0.000106,-0.000138,-0.032,1,1.0,True,True,1.982863
+301,gnome-d2c5d8fffe,Hf-Mo-P-Zr,cand_gnome-d2c5d8fffe,tight_cand_gnome-d2c5d8fffe,0.000138,,,0,,,False,1.000239
+303,gnome-c1378dbff4,Ga-Hf-Rh-Sn,cand_gnome-c1378dbff4,tight_cand_gnome-c1378dbff4,0.00014,-0.008458,-8.598,0,1.0,False,True,1.696338
+54,gnome-c2ed6c7436,Ga-P-Re-Ti,cand_gnome-c2ed6c7436,tight_cand_gnome-c2ed6c7436,-0.000202,-0.002685,-2.483,1,1.0,True,True,0.678321
+133,gnome-9de2f84d1a,B-Hf-Mo-Os-P,cand_gnome-9de2f84d1a,tight_cand_gnome-9de2f84d1a,-0.000227,-0.001367,-1.14,1,1.0,True,True,1.131391
+435,gnome-7ab47f3c82,As-Br-Pt-Te,cand_gnome-7ab47f3c82,tight_cand_gnome-7ab47f3c82,0.000261,0.00165,1.389,0,0.0,True,True,1.91792
+358,gnome-f4cdd41e12,Al-Ga-Pd-Zn,cand_gnome-f4cdd41e12,tight_cand_gnome-f4cdd41e12,-0.000264,0.001583,1.847,1,0.0,False,True,2.102528
+77,gnome-d975697067,Al-Rh-Ru-Y,cand_gnome-d975697067,tight_cand_gnome-d975697067,-0.000283,-0.000685,-0.402,1,1.0,True,True,1.688031
+476,gnome-170c162493,Hf-Nb-P-Ti-Zr,cand_gnome-170c162493,tight_cand_gnome-170c162493,-0.000291,-0.000285,0.006,1,1.0,True,True,1.893589
+176,gnome-51ecc05774,Hf-Nb-P-Ti-Zr,cand_gnome-51ecc05774,tight_cand_gnome-51ecc05774,0.000297,0.000252,-0.045,0,0.0,True,True,1.482716

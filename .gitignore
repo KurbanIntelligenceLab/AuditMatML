@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/build/
+/dist/
+*.egg-info/
+.DS_Store
+.env
+/data/*
+!/data/dft_holdout.csv
+/dft/pseudo/
+/dft/runs/
+/dft/challenge/qe_challenge_state.json
+/runs/

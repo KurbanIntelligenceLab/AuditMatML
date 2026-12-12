@@ -1,0 +1,363 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "sc": "https://schema.org/"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "AuditMatML-Bench",
+  "version": "3.0.0",
+  "description": "Benchmark for trustworthy model-guided discovery under an experimental verification budget: 'For a given model and verification budget, how many discoveries can you trust, and does that hold on data the model has not seen?' Comprises 4 core tracks (Crystal Stability across 26 models, OC20-Dense Adsorption Search, QMOF PBE->HSE06 Fidelity Escalation, and QMugs 509k Molecular Screening), 2 extensions (MF-PCBA doubly-measured HTS and manual-cutoff ProteinGym), and a SHA-256 committed two-part prospective Blind-QE holdout.",
+  "license": "https://opensource.org/licenses/MIT",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "split_manifest.csv",
+      "name": "split_manifest.csv",
+      "contentUrl": "results/auditbench/split_manifest.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "leakage_cards.json",
+      "name": "leakage_cards.json",
+      "contentUrl": "results/auditbench/leakage_cards.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "blind_qe_commitment.json",
+      "name": "blind_qe_commitment.json",
+      "contentUrl": "results/auditbench/blind_qe_commitment.json",
+      "encodingFormat": "application/json"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "#recordset-adsorption_search",
+      "name": "adsorption_search",
+      "description": "Core track for adsorption_search (8 open pools across Test-ID, Test-OOD, Val-ID, Val-OOD; min N=79, min positives=45; exposures=locked_retrospective,tuned_on).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "#adsorption_search/pool_id",
+          "name": "pool_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#adsorption_search/tier",
+          "name": "tier",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#adsorption_search/cluster_id",
+          "name": "cluster_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#adsorption_search/shift_scope",
+          "name": "shift_scope",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#adsorption_search/scores",
+          "name": "scores",
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#adsorption_search/y",
+          "name": "y",
+          "dataType": "sc:Integer"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "#recordset-crystal_stability",
+      "name": "crystal_stability",
+      "description": "Core track for crystal_stability (11 open pools across Test-ID, Test-OOD, Val-ID, Val-OOD; min N=2408, min positives=439; exposures=locked_retrospective,tuned_on).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "#crystal_stability/pool_id",
+          "name": "pool_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#crystal_stability/tier",
+          "name": "tier",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#crystal_stability/cluster_id",
+          "name": "cluster_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#crystal_stability/shift_scope",
+          "name": "shift_scope",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#crystal_stability/scores",
+          "name": "scores",
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#crystal_stability/y",
+          "name": "y",
+          "dataType": "sc:Integer"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "#recordset-mf_pcba",
+      "name": "mf_pcba",
+      "description": "Extension track for mf_pcba (12 open pools across Test-ID, Test-OOD, Val-ID, Val-OOD; min N=1265, min positives=41; exposures=locked_retrospective,tuned_on).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "#mf_pcba/pool_id",
+          "name": "pool_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mf_pcba/tier",
+          "name": "tier",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mf_pcba/cluster_id",
+          "name": "cluster_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mf_pcba/shift_scope",
+          "name": "shift_scope",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mf_pcba/scores",
+          "name": "scores",
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mf_pcba/y",
+          "name": "y",
+          "dataType": "sc:Integer"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "#recordset-mof_escalation",
+      "name": "mof_escalation",
+      "description": "Core track for mof_escalation (8 open pools across Test-ID, Test-OOD, Val-ID, Val-OOD; min N=2102, min positives=65; exposures=locked_retrospective,tuned_on).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "#mof_escalation/pool_id",
+          "name": "pool_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mof_escalation/tier",
+          "name": "tier",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mof_escalation/cluster_id",
+          "name": "cluster_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mof_escalation/shift_scope",
+          "name": "shift_scope",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mof_escalation/scores",
+          "name": "scores",
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#mof_escalation/y",
+          "name": "y",
+          "dataType": "sc:Integer"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "#recordset-molecular_screening",
+      "name": "molecular_screening",
+      "description": "Core track for molecular_screening (8 open pools across Test-ID, Test-OOD, Val-ID, Val-OOD; min N=54867, min positives=3939; exposures=locked_retrospective,tuned_on).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "#molecular_screening/pool_id",
+          "name": "pool_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#molecular_screening/tier",
+          "name": "tier",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#molecular_screening/cluster_id",
+          "name": "cluster_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#molecular_screening/shift_scope",
+          "name": "shift_scope",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#molecular_screening/scores",
+          "name": "scores",
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#molecular_screening/y",
+          "name": "y",
+          "dataType": "sc:Integer"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "#recordset-proteingym",
+      "name": "proteingym",
+      "description": "Extension track for proteingym (45 open pools across Test-ID, Test-OOD, Val-ID, Val-OOD; min N=1519, min positives=312; exposures=locked_retrospective,locked_single_run,tuned_on).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "#proteingym/pool_id",
+          "name": "pool_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#proteingym/tier",
+          "name": "tier",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#proteingym/cluster_id",
+          "name": "cluster_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#proteingym/shift_scope",
+          "name": "shift_scope",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#proteingym/scores",
+          "name": "scores",
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#proteingym/y",
+          "name": "y",
+          "dataType": "sc:Integer"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "#recordset-blind_qe_dev",
+      "name": "blind_qe_dev",
+      "description": "Private prospective Quantum ESPRESSO vc-relax holdout split (Blind-QE-Dev; exposure=historical_partial_exposure_ineligible; is_hidden=True; SHA-256 committed).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "#blind_qe_dev/candidate_id",
+          "name": "candidate_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#blind_qe_dev/scores",
+          "name": "scores",
+          "dataType": "sc:Float"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "#recordset-blind_qe_challenge",
+      "name": "blind_qe_challenge",
+      "description": "Private prospective Quantum ESPRESSO vc-relax holdout split (Blind-QE-Challenge; exposure=historical_partial_exposure_ineligible; is_hidden=True; SHA-256 committed).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "#blind_qe_challenge/candidate_id",
+          "name": "candidate_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#blind_qe_challenge/scores",
+          "name": "scores",
+          "dataType": "sc:Float"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "#recordset-blind_qe_prospective_challenge",
+      "name": "blind_qe_prospective_challenge",
+      "description": "Private prospective Quantum ESPRESSO vc-relax holdout split (Blind-QE-Challenge-v2; exposure=prospective_preregistered_single_run; is_hidden=False; SHA-256 committed).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "#blind_qe_prospective_challenge/candidate_id",
+          "name": "candidate_id",
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "#blind_qe_prospective_challenge/scores",
+          "name": "scores",
+          "dataType": "sc:Float"
+        }
+      ]
+    }
+  ]
+}

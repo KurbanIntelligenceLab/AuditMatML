@@ -1,0 +1,4 @@
+model,draws,certified,fdr,fdr_sem,fdr_final,fdr_final_sem,empty
+ensemble_lcb,1000,2567.366,0.0489,0.0008,0.0489,0.0008,0.066
+ensemble_strong,1000,1495.182,0.0467,0.0016,0.0467,0.0016,0.203
+esen_30m_oam,1000,1080.665,0.0452,0.0019,0.0452,0.0019,0.307
